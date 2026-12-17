@@ -1,0 +1,40 @@
+MIT License
+
+Copyright (c) 2026 xingcanchen
+
+This license covers only the code in this repository: the .ts, .tsx, .css,
+.html, .cjs, .mjs and .py files, the data tables in data/ and the build
+configuration. It does NOT cover, and grants no rights to:
+
+- the AI-generated images in public/art/ (faction flags, unit art, general
+  portraits and region pictures), made with OpenAI Codex's built-in image
+  generation and a local Krea2 model;
+- the application icon (electron/icon.ico, electron/icon.png) and the
+  screenshots in docs/screenshots/;
+- the fonts Rajdhani and Share Tech Mono, which are bundled into the built
+  game from npm packages and stay under the SIL Open Font License 1.1 with
+  their own copyright notices (see OFL.txt).
+
+The map files in public/map/ are generated from Natural Earth data. Natural
+Earth data is in the public domain (Made with Natural Earth); this license
+does not restrict that data.
+
+See README.md for details.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

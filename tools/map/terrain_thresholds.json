@@ -1,0 +1,9 @@
+{
+  "mountain": 12.5,
+  "hills": 6.0,
+  "desert_warm": 30.0,
+  "desert_green": -3.0,
+  "desert_rough": 4.0,
+  "forest_green": 26.0,
+  "forest_lum": 176.0
+}

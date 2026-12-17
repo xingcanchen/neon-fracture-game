@@ -1,0 +1,5 @@
+id,name,cost,cooldown,days,target,desc
+sabotage,设施瘫痪,100,30,30,province,目标省份里最值钱的 1 个建筑停工 30 天
+jam,交通干扰,80,20,15,province,目标省份里的敌军行军速度 −50%，持续 15 天
+intrusion,指挥链入侵,120,30,0,army,目标军团所有单位兵力 −10%（友军误击）
+propaganda,宣传渗透,160,60,0,faction,目标国家稳定度 −5

@@ -1,0 +1,8 @@
+id,corp,name,upfront,monthly,months,influence,charter,effects,desc
+arms_lease,anvil,军备租赁,0,40,12,15,0,units:armor*3,立即在首都获得 3 个装甲营；每月 40 信用点，12 个月
+mercenaries,anvil,雇佣兵军团,0,80,6,10,0,mercs:commando*3;mercs:armor*2,一支 12 宽度的精锐军团，6 个月后撤走
+grid_hosting,weavelink,格网托管,0,0,0,20,1,flat_compute:5;cyber_defense:0.2,算力 +5、网络防御 +20%；长期有效，交出 1 个特许区
+augment_trial,vela,义体试验计划,0,0,12,15,0,augment_cost:-0.3;stability:-3,义体突击队和外骨骼机甲成本 −30%；神经过载让稳定度 −3，12 个月
+war_loan,pacifica,战争贷款,0,0,18,10,0,credits_now:1000;repay:1400,立即获得 1000 信用点，18 个月后一次偿还 1400
+energy_charter,deepwell,能源特许,0,0,0,20,1,flat_power:20,电力 +20；长期有效，交出 1 个特许区
+water_trust,verdance,水权托管,0,20,12,20,0,flat_water:6;stability:5,水 +6、稳定度 +5；每月 20 信用点，12 个月

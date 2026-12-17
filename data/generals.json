@@ -1,0 +1,18 @@
+[
+  { "id": "west", "name": "埃莉诺·韦斯特", "name_en": "Eleanor West", "style": "assault", "start": true,
+    "bio": "前匹兹堡铁路警备队长，灰冬时期带着三列装甲列车打通了俄亥俄河谷。只相信速度。" },
+  { "id": "okafor", "name": "马库斯·奥卡福", "name_en": "Marcus Okafor", "style": "hold", "start": true,
+    "bio": "底特律装配厂的工会纠察队长，出了名的守得住。他的防线从没被正面突破过。" },
+  { "id": "quiroga", "name": "伊莎贝尔·基罗加", "name_en": "Isabel Quiroga", "style": "balanced",
+    "bio": "边境巡逻队出身的参谋，熟悉沙漠和山地，打仗像下棋。" },
+  { "id": "hatfield", "name": "丹尼尔·哈特菲尔德", "name_en": "Daniel Hatfield", "style": "assault",
+    "bio": "阿巴拉契亚山地游击队的老兵，左臂是军用义体。喜欢夜袭。" },
+  { "id": "lin", "name": "林哲", "name_en": "Lin Zhe", "style": "balanced",
+    "bio": "湾区数据中心的前安全主管，把无人机群和网络战小组编进了同一个指挥链。" },
+  { "id": "beck", "name": "阿米拉·贝克", "name_en": "Amira Beck", "style": "hold",
+    "bio": "科罗拉多大坝守备司令，在缺水和围困中守了十四个月。" },
+  { "id": "vega", "name": "拉蒙·维加", "name_en": "Ramón Vega", "style": "assault",
+    "bio": "墨西哥湾沿岸的雇佣兵指挥官，转投正规军后仍保留着雇佣兵的狠劲。" },
+  { "id": "dubois", "name": "卡特琳·杜布瓦", "name_en": "Catherine Dubois", "style": "hold",
+    "bio": "蒙特利尔城防总监，擅长把城市变成要塞。" }
+]

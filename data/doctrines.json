@@ -1,0 +1,16 @@
+[
+  { "id": "war_budget", "name": "战时财政", "branch": "economy", "tier": 1, "cost": 80, "effects": "credits:0.05", "desc": "压缩民政开支，信用点收入 +5%" },
+  { "id": "reserve_fund", "name": "国家储备金", "branch": "economy", "tier": 2, "cost": 180, "effects": "start_credits:400", "desc": "开局多 400 信用点" },
+  { "id": "tax_reform", "name": "税制改革", "branch": "economy", "tier": 3, "cost": 320, "effects": "credits:0.1", "desc": "信用点收入 +10%" },
+  { "id": "war_appropriation", "name": "军费特别拨款", "branch": "economy", "tier": 4, "cost": 500, "effects": "credits:0.1;start_credits:600", "desc": "信用点收入 +10%，开局多 600 信用点" },
+
+  { "id": "standard_lines", "name": "产线标准化", "branch": "industry", "tier": 1, "cost": 80, "effects": "prod:0.1", "desc": "工业值 +10%" },
+  { "id": "engineer_corps", "name": "工程兵团", "branch": "industry", "tier": 2, "cost": 180, "effects": "build_speed:0.15", "desc": "建造速度 +15%" },
+  { "id": "research_drive", "name": "科研动员", "branch": "industry", "tier": 3, "cost": 320, "effects": "compute:0.15", "desc": "算力 +15%" },
+  { "id": "total_industry", "name": "全面军工化", "branch": "industry", "tier": 4, "cost": 500, "effects": "prod:0.2", "desc": "工业值 +20%" },
+
+  { "id": "drill", "name": "精兵训练", "branch": "military", "tier": 1, "cost": 80, "effects": "combat:0.05", "desc": "所有部队战斗力 +5%" },
+  { "id": "defense_in_depth", "name": "纵深防御", "branch": "military", "tier": 2, "cost": 180, "effects": "defense:0.1", "desc": "防御 +10%" },
+  { "id": "shock_doctrine", "name": "突击条令", "branch": "military", "tier": 3, "cost": 320, "effects": "soft_attack:0.1;hard_attack:0.1", "desc": "软攻和硬攻 +10%" },
+  { "id": "iron_discipline", "name": "铁血纪律", "branch": "military", "tier": 4, "cost": 500, "effects": "combat:0.1;stability:5", "desc": "战斗力 +10%，稳定度 +5" }
+]

@@ -1,0 +1,41 @@
+id,name,branch,tier,requires,effects,desc
+automation_1,自动化产线 I,industry,1,,build_speed:0.1,工厂流水线由调度 AI 接管
+scrap_recycling,废料回收,industry,1,,prod:0.1,从灰冬留下的电子垃圾里回收军工原料
+supply_chain_ai,供应链 AI,industry,2,automation_1,credits:0.1;research_slot:1,预测式物流让每一枚信用点都流动起来
+modular_construction,模块化建造,industry,2,automation_1,parallel_builds:1;slots:1,预制模块让每个省份能容纳更多设施
+printed_arms,军备 3D 打印,industry,2,scrap_recycling,prod:0.1,枪械和弹药在前线就地打印
+automation_2,自动化产线 II,industry,3,modular_construction,build_speed:0.15,无人工厂二十四小时运转
+war_economy,战时经济,industry,3,supply_chain_ai,prod:0.25,全面转入战时生产
+nanofab,纳米制造,industry,4,automation_2,build_speed:0.15;prod:0.1,原子级装配，芯片良率翻倍
+efficient_pv,高效光伏,energy,1,,power:0.1,钙钛矿叠层电池
+membrane_desal,膜法淡化,energy,1,,water:0.2,石墨烯滤膜让淡化厂耗电减半
+grid_storage,储能电网,energy,2,efficient_pv,power:0.1,固态电池阵列削平用电高峰
+grid_hardening,电网加固,energy,2,efficient_pv,cyber_defense:0.15;grayout_repair:1,修复灰冬烧毁的变电站，断电带重新亮起
+climate_architecture,气候适应建筑,energy,2,membrane_desal,stability:5;water_demand:-0.1,隔热外墙与雨水回收
+smr,小型模块堆,energy,3,grid_storage,power:0.15,集装箱大小的核电站
+atmo_water,大气取水,energy,3,membrane_desal,water:0.25,从空气里凝结饮用水
+fusion_ignition,聚变点火,energy,4,smr,unlock:fusion,商用聚变堆点火成功
+smart_rifles,智能步枪,military,1,,soft_attack:0.1,子弹会转弯
+precision_guidance,精确制导,military,1,,artillery:0.15,每一发导弹都有自己的眼睛
+active_protection,主动防护装甲,military,2,smart_rifles,armor:0.1,在来袭弹药命中前将其拦截
+loitering_munitions,巡飞弹,military,2,precision_guidance,hard_attack:0.1,在战场上空盘旋等待目标
+urban_doctrine,城市战条令,military,2,smart_rifles,urban_combat:0.15,逐楼逐层的推进战术
+exo_prototype,外骨骼原型,military,3,active_protection,defense:0.1,步兵能扛起重机枪
+tiltrotor,倾转旋翼炮艇,military,3,loitering_munitions,unlock_unit:gunship,解锁倾转旋翼炮艇
+exo_mech,外骨骼机甲,military,4,exo_prototype,unlock_unit:mech,解锁外骨骼机甲
+neural_interface,基础神经接口,cyberware,1,,unlock:clinic,解锁义体诊所
+tactical_optics,战术视觉增强,cyberware,2,neural_interface,combat:0.05,义眼实时标注敌我
+muscle_augment,肌肉强化,cyberware,2,neural_interface,defense:0.05,人工肌纤维让士兵扛得更久
+rejection_suppressant,排异抑制剂,cyberware,2,neural_interface,overload:-0.25,神经过载风险降低
+cyber_commandos,义体突击队,cyberware,3,tactical_optics|muscle_augment,unlock_unit:commando,解锁义体突击队
+civilian_augments,民用义体普及,cyberware,3,muscle_augment,prod:0.1;build_speed:0.05,工人也装上了机械臂
+neural_stabilization,神经稳定疗法,cyberware,3,rejection_suppressant,stability:5;overload:-0.25,神经过载症可以治疗了
+neural_accel,军用神经加速,cyberware,4,cyber_commandos,combat:0.1,反应速度提升到毫秒级
+sovereign_grid,主权格网,network,1,,unlock:netnode;compute:0.1,解锁网络节点
+firewall,防火墙架构,network,2,sovereign_grid,cyber_defense:0.2,多层隔离的格网边界
+intrusion_1,入侵套件 I,network,2,sovereign_grid,cyber_attack:0.2,从零日瘟疫残骸中逆向出的攻击工具
+drone_swarm_control,无人机集群控制,network,2,intrusion_1,unlock_unit:drones,解锁无人机群
+ecm,电子对抗,network,3,drone_swarm_control,unlock:ecm,解锁防空/电子对抗阵地
+intrusion_2,入侵套件 II,network,3,intrusion_1|firewall,cyber_attack:0.25,能穿透企业级防火墙
+ghost_takeover,幽灵机房接管,network,4,intrusion_2,compute:0.3,夺回旧时代机房的算力——如果它们愿意交出来
+ai_tactics,AI 战术协同,network,4,ghost_takeover,combat:0.1;research_slot:1,战术 AI 接管师级指挥

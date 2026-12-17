@@ -1,0 +1,74 @@
+[
+  { "id": "g_budget", "name": "战时预算", "faction": "", "tag": "economy", "x": 0, "y": 0, "effects": "credits:0.05", "desc": "砍掉一半民政项目，财政部只批军费。" },
+  { "id": "g_bonds", "name": "国债发行", "faction": "", "tag": "economy", "x": 0, "y": 1, "requires": ["g_budget"], "effects": "money:600", "desc": "以未来十年的水费作抵押发行重建债券。" },
+  { "id": "g_rebuild", "name": "基建复兴", "faction": "", "tag": "economy", "x": 1, "y": 1, "requires": ["g_budget"], "effects": "build_speed:0.15", "desc": "把灰冬后废弃的工程队重新编成国营建筑公司。" },
+  { "id": "g_taxnet", "name": "自动征税网", "faction": "", "tag": "economy", "x": 0.5, "y": 2, "requires": ["g_bonds|g_rebuild"], "effects": "credits:0.08", "desc": "每一笔格网交易都被实时抽税。" },
+  { "id": "g_mobilize", "name": "军工动员", "faction": "", "tag": "industry", "x": 2, "y": 0, "effects": "prod:0.1", "desc": "民用产线三班倒，优先供应前线。" },
+  { "id": "g_convert", "name": "民转军", "faction": "", "tag": "industry", "x": 2, "y": 1, "requires": ["g_mobilize"], "effects": "build:mil:2", "desc": "征用两座汽车厂改造为军工厂。" },
+  { "id": "g_compute", "name": "算力征用", "faction": "", "tag": "industry", "x": 3, "y": 1, "requires": ["g_mobilize"], "effects": "compute:0.15", "desc": "民用机房按战时条例划给军方科研。" },
+  { "id": "g_conscript", "name": "征兵令", "faction": "", "tag": "military", "x": 4, "y": 0, "effects": "army:infantry:3", "desc": "18 到 40 岁的男女登记服役。" },
+  { "id": "g_reform", "name": "条令改革", "faction": "", "tag": "military", "x": 4, "y": 1, "requires": ["g_conscript"], "effects": "combat:0.05", "desc": "把灰冬战争的教训写进作战条令。" },
+  { "id": "g_depth", "name": "纵深防御", "faction": "", "tag": "military", "x": 4, "y": 2, "requires": ["g_reform"], "exclusive": ["g_shock"], "effects": "defense:0.1", "desc": "层层设防，用空间换时间。" },
+  { "id": "g_shock", "name": "突击条令", "faction": "", "tag": "military", "x": 5, "y": 2, "requires": ["g_reform"], "exclusive": ["g_depth"], "effects": "soft_attack:0.08;hard_attack:0.08", "desc": "集中装甲和无人机，在一点上撕开防线。" },
+  { "id": "g_propaganda", "name": "宣传部", "faction": "", "tag": "politics", "x": 5, "y": 0, "effects": "stability:5", "desc": "每块广告屏都在播国歌。" },
+
+  { "id": "dir_mobilize", "name": "重铸动员令", "faction": "directorate", "tag": "industry", "x": 0.5, "y": 0, "effects": "prod:0.1;stability_now:-5", "desc": "执政官黑尔宣布全国进入重铸状态。" },
+  { "id": "dir_nationalize", "name": "铁砧国有化", "faction": "directorate", "tag": "industry", "x": 0, "y": 1, "requires": ["dir_mobilize"], "exclusive": ["dir_anvil"], "effects": "prod:0.15;credits:-0.05;relation:syndicate:10", "desc": "把铁砧军工收归国有，工团的工人第一次对执政府点头。" },
+  { "id": "dir_anvil", "name": "铁砧授权", "faction": "directorate", "tag": "economy", "x": 1, "y": 1, "requires": ["dir_mobilize"], "exclusive": ["dir_nationalize"], "effects": "money:800;combat:0.05", "desc": "给铁砧军工无限期合同，换来现金和私人军事顾问。" },
+  { "id": "dir_lakes", "name": "五大湖攻势", "faction": "directorate", "tag": "military", "x": 0.5, "y": 2, "requires": ["dir_nationalize|dir_anvil"], "effects": "army:armor:3;combat:0.05", "desc": "三个装甲营开往伊利湖南岸。" },
+
+  { "id": "syn_councils", "name": "工厂委员会", "faction": "syndicate", "tag": "industry", "x": 0.5, "y": 0, "effects": "prod:0.1", "desc": "车间由工人选出的委员会管理。" },
+  { "id": "syn_militia", "name": "人民民兵", "faction": "syndicate", "tag": "military", "x": 0, "y": 1, "requires": ["syn_councils"], "exclusive": ["syn_assembly"], "effects": "army:militia:6;defense:0.05", "desc": "每个工会分会组建一个民兵连。" },
+  { "id": "syn_assembly", "name": "工人议会", "faction": "syndicate", "tag": "politics", "x": 1, "y": 1, "requires": ["syn_councils"], "exclusive": ["syn_militia"], "effects": "stability:8;credits:0.05", "desc": "总干事科瓦奇把权力交给全体代表大会。" },
+  { "id": "syn_arsenal", "name": "底特律兵工联合体", "faction": "syndicate", "tag": "industry", "x": 0.5, "y": 2, "requires": ["syn_militia|syn_assembly"], "effects": "build:mil:3;prod:0.1", "desc": "整条底特律河两岸都在造坦克。" },
+
+  { "id": "cas_hydro", "name": "水电出口", "faction": "cascadia", "tag": "economy", "x": 0.5, "y": 0, "effects": "credits:0.1", "desc": "哥伦比亚河的电卖到了整个西海岸。" },
+  { "id": "cas_greentech", "name": "绿色科技计划", "faction": "cascadia", "tag": "industry", "x": 0, "y": 1, "requires": ["cas_hydro"], "exclusive": ["cas_cascade"], "effects": "compute:0.2;power:0.1", "desc": "大学和实验室拿到了战前十倍的预算。" },
+  { "id": "cas_cascade", "name": "喀斯喀特防线", "faction": "cascadia", "tag": "military", "x": 1, "y": 1, "requires": ["cas_hydro"], "exclusive": ["cas_greentech"], "effects": "build:fort:4;defense:0.1", "desc": "在山口修起一连串碉堡。" },
+  { "id": "cas_accord", "name": "自由协约总部", "faction": "cascadia", "tag": "politics", "x": 0.5, "y": 2, "requires": ["cas_greentech|cas_cascade"], "effects": "stability:5;combat:0.05;relation:charter:10;relation:compact:10", "desc": "西雅图成为自由协约的常设总部。" },
+
+  { "id": "cha_rationing", "name": "水配给制度", "faction": "charter", "tag": "economy", "x": 0.5, "y": 0, "effects": "water_demand:-0.15;stability_now:-5", "desc": "草坪、泳池和洗车全部禁止。" },
+  { "id": "cha_weavelink", "name": "蛛网主权格网", "faction": "charter", "tag": "industry", "x": 0, "y": 1, "requires": ["cha_rationing"], "exclusive": ["cha_vela"], "effects": "compute:0.2;cyber_attack:0.1", "desc": "蛛网通讯把全州的算力接进一张网。" },
+  { "id": "cha_vela", "name": "薇拉义体军团", "faction": "charter", "tag": "military", "x": 1, "y": 1, "requires": ["cha_rationing"], "exclusive": ["cha_weavelink"], "effects": "augment_cost:-0.2;army:commando:2", "desc": "薇拉神经免费为志愿者安装军用义体。" },
+  { "id": "cha_silicon", "name": "硅谷算力霸权", "faction": "charter", "tag": "economy", "x": 0.5, "y": 2, "requires": ["cha_weavelink|cha_vela"], "effects": "compute:0.1;money:1000;credits:0.05", "desc": "全北美的芯片订单都要经过圣何塞。" },
+
+  { "id": "ls_deepwell", "name": "深井扩产", "faction": "lonestar", "tag": "economy", "x": 0.5, "y": 0, "effects": "power:0.15;credits:0.05", "desc": "深井能源重新打开了二叠纪盆地的老井。" },
+  { "id": "ls_energy", "name": "能源外交", "faction": "lonestar", "tag": "economy", "x": 0, "y": 1, "requires": ["ls_deepwell"], "exclusive": ["ls_rangers"], "effects": "money:1200;stability:3", "desc": "电卖给执政府，也卖给自由协约。" },
+  { "id": "ls_rangers", "name": "孤星游骑兵", "faction": "lonestar", "tag": "military", "x": 1, "y": 1, "requires": ["ls_deepwell"], "exclusive": ["ls_energy"], "effects": "army:armor:2;combat:0.05", "desc": "石油家族出钱武装起来的装甲游骑兵。" },
+  { "id": "ls_empire", "name": "德州能源帝国", "faction": "lonestar", "tag": "economy", "x": 0.5, "y": 2, "requires": ["ls_energy|ls_rangers"], "effects": "credits:0.15", "desc": "加拉格尔总统说：谁有电，谁就有北美。" },
+
+  { "id": "cc_dams", "name": "大坝军管", "faction": "compact", "tag": "economy", "x": 0.5, "y": 0, "effects": "water:0.15", "desc": "每座大坝都驻进了一个连。" },
+  { "id": "cc_drones", "name": "无人机联队", "faction": "compact", "tag": "military", "x": 0, "y": 1, "requires": ["cc_dams"], "exclusive": ["cc_rareearth"], "effects": "army:drones:3;combat:0.05", "desc": "沙漠里的无人机基地扩编成联队。" },
+  { "id": "cc_rareearth", "name": "稀土出口", "faction": "compact", "tag": "economy", "x": 1, "y": 1, "requires": ["cc_dams"], "exclusive": ["cc_drones"], "effects": "money:1000;credits:0.05", "desc": "芒廷帕斯的稀土按吨卖给加州。" },
+  { "id": "cc_river", "name": "全流域水权法", "faction": "compact", "tag": "politics", "x": 0.5, "y": 2, "requires": ["cc_drones|cc_rareearth"], "effects": "water:0.1;stability:5;relation:charter:-10", "desc": "奥尔特加宣布科罗拉多河每一滴水都归联盟调配。" },
+
+  { "id": "mx_maquila", "name": "北部制造带", "faction": "mexico", "tag": "industry", "x": 0.5, "y": 0, "effects": "prod:0.1;build:civ:2", "desc": "边境工厂城一夜之间扩大了一倍。" },
+  { "id": "mx_water", "name": "边境水源计划", "faction": "mexico", "tag": "economy", "x": 0, "y": 1, "requires": ["mx_maquila"], "exclusive": ["mx_north"], "effects": "water:0.1;stability:3", "desc": "在格兰德河上游修建新的蓄水工程。" },
+  { "id": "mx_north", "name": "北方军", "faction": "mexico", "tag": "military", "x": 1, "y": 1, "requires": ["mx_maquila"], "exclusive": ["mx_water"], "effects": "army:infantry:4;combat:0.05", "desc": "维加总统把四个机步营调到了北部边境。" },
+  { "id": "mx_century", "name": "墨西哥世纪", "faction": "mexico", "tag": "economy", "x": 0.5, "y": 2, "requires": ["mx_water|mx_north"], "effects": "credits:0.1;prod:0.05", "desc": "北方在燃烧，墨西哥在崛起。" },
+
+  { "id": "ca_water", "name": "北方水资源", "faction": "canada", "tag": "economy", "x": 0.5, "y": 0, "effects": "water:0.2;credits:0.05", "desc": "冰川融水装进管道向南输送。" },
+  { "id": "ca_trade", "name": "中立贸易", "faction": "canada", "tag": "economy", "x": 0, "y": 1, "requires": ["ca_water"], "exclusive": ["ca_arctic"], "effects": "credits:0.1", "desc": "渥太华和每一方都做生意。" },
+  { "id": "ca_arctic", "name": "北方防务", "faction": "canada", "tag": "military", "x": 1, "y": 1, "requires": ["ca_water"], "exclusive": ["ca_trade"], "effects": "defense:0.15", "desc": "边境线上的每座城镇都有地下掩体。" },
+  { "id": "ca_federation", "name": "北方联邦", "faction": "canada", "tag": "politics", "x": 0.5, "y": 2, "requires": ["ca_trade|ca_arctic"], "effects": "stability:8;build:civ:2", "desc": "各省在渥太华签下新的联邦宪章。" },
+
+  { "id": "qc_unity", "name": "法语区团结", "faction": "quebec", "tag": "politics", "x": 0.5, "y": 0, "effects": "stability:8", "desc": "蒙特利尔街头挂满了鸢尾花旗。" },
+  { "id": "qc_umbrella", "name": "执政府保护伞", "faction": "quebec", "tag": "military", "x": 0, "y": 1, "requires": ["qc_unity"], "exclusive": ["qc_autonomy"], "effects": "money:600;defense:0.1;relation:directorate:15", "desc": "执政府的军事顾问进驻魁北克城。" },
+  { "id": "qc_autonomy", "name": "自主之路", "faction": "quebec", "tag": "economy", "x": 1, "y": 1, "requires": ["qc_unity"], "exclusive": ["qc_umbrella"], "effects": "credits:0.1;relation:directorate:-10", "desc": "魁北克不做任何人的附庸。" },
+  { "id": "qc_fortress", "name": "圣劳伦斯要塞", "faction": "quebec", "tag": "military", "x": 0.5, "y": 2, "requires": ["qc_umbrella|qc_autonomy"], "effects": "build:fort:4;defense:0.05", "desc": "圣劳伦斯河两岸修起了炮台。" },
+
+  { "id": "pl_harvest", "name": "绿脉增产", "faction": "plains", "tag": "economy", "x": 0.5, "y": 0, "effects": "credits:0.1", "desc": "绿脉农业的基因作物种满了整个大平原。" },
+  { "id": "pl_vassal", "name": "忠诚附庸", "faction": "plains", "tag": "economy", "x": 0, "y": 1, "requires": ["pl_harvest"], "exclusive": ["pl_free"], "effects": "money:800;relation:directorate:15", "desc": "向匹兹堡多交一成粮食，换来一大笔补贴。" },
+  { "id": "pl_free", "name": "草原独立", "faction": "plains", "tag": "politics", "x": 1, "y": 1, "requires": ["pl_harvest"], "exclusive": ["pl_vassal"], "effects": "stability:8;combat:0.05;relation:directorate:-15", "desc": "奥马哈的农场主们不想再给执政府交粮。" },
+  { "id": "pl_granary", "name": "粮仓经济", "faction": "plains", "tag": "economy", "x": 0.5, "y": 2, "requires": ["pl_vassal|pl_free"], "effects": "water:0.1;credits:0.1", "desc": "饿着肚子的北美离不开大平原。" },
+
+  { "id": "gu_levee", "name": "防洪大堤", "faction": "gulf", "tag": "politics", "x": 0.5, "y": 0, "effects": "stability:8;build_speed:0.1", "desc": "终于有人开始修新奥尔良的大堤了。" },
+  { "id": "gu_labor", "name": "难民劳工", "faction": "gulf", "tag": "industry", "x": 0, "y": 1, "requires": ["gu_levee"], "exclusive": ["gu_militia"], "effects": "prod:0.1;stability:-3", "desc": "营地里的难民被编进了工厂。" },
+  { "id": "gu_militia", "name": "海湾民兵", "faction": "gulf", "tag": "military", "x": 1, "y": 1, "requires": ["gu_levee"], "exclusive": ["gu_labor"], "effects": "army:militia:6", "desc": "每条街区都有自己的民兵。" },
+  { "id": "gu_rebuild", "name": "新奥尔良重建", "faction": "gulf", "tag": "economy", "x": 0.5, "y": 2, "requires": ["gu_labor|gu_militia"], "effects": "build:civ:3;credits:0.05", "desc": "半淹的城市从水里重新站起来。" },
+
+  { "id": "co_smuggle", "name": "走私航线", "faction": "coral", "tag": "economy", "x": 0.5, "y": 0, "effects": "credits:0.15", "desc": "佛罗里达海峡里的每条船都要交过路费。" },
+  { "id": "co_privateers", "name": "海盗私掠", "faction": "coral", "tag": "economy", "x": 0, "y": 1, "requires": ["co_smuggle"], "exclusive": ["co_freeport"], "effects": "money:1000;relation:gulf:-15", "desc": "给海盗发私掠许可证，抽三成。" },
+  { "id": "co_freeport", "name": "自由港中立", "faction": "coral", "tag": "politics", "x": 1, "y": 1, "requires": ["co_smuggle"], "exclusive": ["co_privateers"], "effects": "stability:5;defense:0.1", "desc": "珊瑚港对所有人开放，也不欢迎任何军队。" },
+  { "id": "co_blackmarket", "name": "珊瑚港黑市", "faction": "coral", "tag": "economy", "x": 0.5, "y": 2, "requires": ["co_privateers|co_freeport"], "effects": "money:1500;augment_cost:-0.15", "desc": "全北美最便宜的军用义体都在这里。" }
+]

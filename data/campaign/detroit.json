@@ -1,0 +1,78 @@
+{
+  "id": "detroit",
+  "order": 1,
+  "name": "底特律防线",
+  "name_en": "THE DETROIT LINE",
+  "startDate": "2071-03-01",
+  "briefing": "2071 年 3 月，合众国执政府以“恢复秩序”为名越过俄亥俄边界，一夜之间拿下了托莱多。工团的装配线还在运转，但底特律离前线只剩一个省。\n\n你要做的是：稳住底特律，补上芝加哥方向的缺口，等执政府的攻势耗尽；或者抓住机会，把托莱多夺回来。",
+  "player": "syndicate",
+  "enemy": "directorate",
+  "region": ["US-MI-*", "US-WI-*", "US-IL-*", "US-IN-*", "US-OH-*", "US-PA-01", "US-PA-04", "US-KY-01", "US-KY-02", "US-WV-02"],
+  "owners": { "US-OH-03": "syndicate" },
+  "occupied": { "US-OH-03": "directorate" },
+  "capitals": { "syndicate": "US-MI-01", "directorate": "US-PA-01" },
+  "credits": { "syndicate": 900, "directorate": 0 },
+  "enemyEconomy": false,
+  "armies": [
+    { "owner": "syndicate", "province": "US-MI-01", "units": { "infantry": 4, "militia": 2, "artillery": 1 } },
+    { "owner": "syndicate", "province": "US-MI-05", "units": { "infantry": 2, "militia": 3 } },
+    { "owner": "syndicate", "province": "US-IL-01", "units": { "infantry": 2, "militia": 2 } },
+    { "owner": "syndicate", "province": "US-IN-01", "units": { "militia": 3 } },
+    { "owner": "directorate", "province": "US-OH-03", "units": { "infantry": 3, "militia": 2, "artillery": 1 } },
+    { "owner": "directorate", "province": "US-OH-02", "units": { "infantry": 3, "armor": 1 } },
+    { "owner": "directorate", "province": "US-OH-04", "units": { "infantry": 2, "militia": 2 } },
+    { "owner": "directorate", "province": "US-OH-01", "units": { "infantry": 2, "militia": 2 } }
+  ],
+  "timeLimit": 180,
+  "victory": [
+    { "type": "hold", "provinces": ["US-MI-01", "US-IL-01"], "text": "守住底特律和芝加哥，直到第 180 天" },
+    { "type": "capture", "provinces": ["US-OH-03"], "text": "或者：夺回托莱多" }
+  ],
+  "defeat": [
+    { "type": "lose", "provinces": ["US-MI-01"], "text": "底特律失守" }
+  ],
+  "waves": [
+    { "day": 20, "spawn": "US-OH-01", "target": "US-OH-03", "units": { "infantry": 3, "artillery": 1 }, "text": "执政府增援部队从克利夫兰开往托莱多" },
+    { "day": 45, "spawn": "US-OH-02", "target": "US-IN-03", "units": { "infantry": 4, "militia": 2, "armor": 1 }, "text": "执政府第二集群向韦恩堡推进，目标是印第安纳通往芝加哥的走廊" },
+    { "day": 80, "spawn": "US-PA-01", "target": "US-MI-01", "units": { "infantry": 5, "armor": 2, "artillery": 2 }, "text": "执政府主力从匹兹堡出发，直扑底特律" },
+    { "day": 115, "spawn": "US-KY-01", "target": "US-IN-01", "units": { "infantry": 4, "militia": 3, "artillery": 1 }, "text": "执政府南方集群从路易斯维尔北上，攻向印第安纳波利斯" },
+    { "day": 145, "spawn": "US-OH-02", "target": "US-IL-01", "units": { "infantry": 4, "armor": 2, "artillery": 1 }, "text": "执政府最后一次攻势：目标芝加哥" }
+  ],
+  "events": [
+    { "day": 1, "text": "托莱多已经落入执政府手中。底特律的工厂区正在疏散。" },
+    { "day": 90, "text": "工团各地工会宣布延长工时，支援前线。", "credits": 300 },
+    { "day": 160, "text": "执政府的补给线越拉越长，前线士兵开始抱怨弹药不足。" }
+  ],
+  "tutorial": [
+    {
+      "id": "build",
+      "title": "建造",
+      "text": "前线需要更多武器。点一个己方省份（比如大急流城），在右侧面板的“建筑”里排一座军工厂。军工厂越多，每天的工业值越高，部队造得越快。",
+      "goal": "build"
+    },
+    {
+      "id": "produce",
+      "title": "生产",
+      "text": "按 P 打开生产面板，下单生产机械化步兵或民兵。部队造好后出现在离前线最近的军工厂，也可以在面板里指定出兵地点。",
+      "goal": "produce"
+    },
+    {
+      "id": "move",
+      "title": "军团移动",
+      "text": "左键点地图上的军团图标选中它，再右键点目标省份让它移动。试着把本顿港的军团调到底特律加强防守。",
+      "goal": "move"
+    },
+    {
+      "id": "battle",
+      "title": "战斗",
+      "text": "军团进入有敌军的省份就会开战。地形、河流和工事都会帮助防守方。按空格可以暂停，按 1–5 调整速度。",
+      "goal": "battle"
+    },
+    {
+      "id": "occupy",
+      "title": "占领",
+      "text": "打赢之后军团留在敌方省份里，进度条走满就完成占领。把托莱多夺回来，这一关就直接胜利。",
+      "goal": "occupy"
+    }
+  ]
+}

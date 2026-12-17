@@ -1,0 +1,8 @@
+[
+  { "id": "anvil", "name": "铁砧军工", "name_en": "Anvil Arms", "color": "#ff5a36", "industry": "军工、私人军事承包" },
+  { "id": "weavelink", "name": "蛛网通讯", "name_en": "Weavelink", "color": "#00e5ff", "industry": "主权格网运营、网络安全" },
+  { "id": "vela", "name": "薇拉神经", "name_en": "Vela Neurotech", "color": "#ff3fb4", "industry": "义体、神经接口" },
+  { "id": "pacifica", "name": "太平洋信托", "name_en": "Pacifica Trust", "color": "#5b7dff", "industry": "金融、港口物流" },
+  { "id": "deepwell", "name": "深井能源", "name_en": "Deepwell Energy", "color": "#ffd23f", "industry": "石油、聚变" },
+  { "id": "verdance", "name": "绿脉农业", "name_en": "Verdance Agritech", "color": "#7dff6a", "industry": "农业、水处理" }
+]

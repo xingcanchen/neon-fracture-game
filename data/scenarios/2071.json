@@ -1,0 +1,72 @@
+{
+  "id": "2071",
+  "name": "重铸之年 2071",
+  "startDate": "2071-03-01",
+  "wars": [["directorate", "syndicate"]],
+  "alliances": [["cascadia", "charter", "compact"]],
+  "armyScale": { "syndicate": 1.25 },
+  "extraBuildings": { "syndicate": { "mil": 12 } },
+  "borderForts": { "syndicate": 2 },
+  "capitals": {
+    "directorate": "US-PA-01",
+    "syndicate": "US-MI-01",
+    "cascadia": "US-WA-01",
+    "charter": "US-CA-01",
+    "lonestar": "US-TX-01",
+    "compact": "US-CO-01",
+    "mexico": "MX-DIF-01",
+    "canada": "CA-ON-01",
+    "quebec": "CA-QC-01",
+    "plains": "US-NE-01",
+    "gulf": "US-LA-01",
+    "coral": "US-FL-01"
+  },
+  "ownersByAdmin1": {
+    "directorate": ["US-ME", "US-NH", "US-VT", "US-MA", "US-RI", "US-CT", "US-NY", "US-NJ", "US-PA", "US-DE", "US-MD", "US-VA", "US-WV", "US-NC", "US-SC", "US-TN", "US-KY", "US-OH"],
+    "syndicate": ["US-MI", "US-IL", "US-IN", "US-WI", "US-MN"],
+    "cascadia": ["US-WA", "US-OR", "CA-BC"],
+    "charter": ["US-CA"],
+    "lonestar": ["US-TX", "US-OK"],
+    "compact": ["US-CO", "US-UT", "US-NV", "US-AZ", "US-NM", "US-WY", "US-ID"],
+    "mexico": ["MX-*"],
+    "canada": ["CA-AB", "CA-SK", "CA-MB", "CA-ON", "CA-NB", "CA-NS", "CA-PE", "CA-NL"],
+    "quebec": ["CA-QC"],
+    "plains": ["US-KS", "US-NE", "US-SD", "US-ND", "US-IA", "US-MO", "US-MT"],
+    "gulf": ["US-LA", "US-MS", "US-AL", "US-GA", "US-AR"],
+    "coral": ["US-FL"]
+  },
+  "ownersByProvince": {
+    "US-ID-03": "cascadia"
+  },
+  "grayout": ["US-WV-01", "US-WV-02", "US-KY-03", "US-VA-03"],
+  "corpInfluence": { "charter": { "weavelink": 45, "vela": 42, "pacifica": 42 }, "directorate": { "anvil": 40 }, "lonestar": { "deepwell": 35 } },
+  "charters": {
+    "US-PA-01": "anvil",
+    "US-CA-01": "weavelink",
+    "US-CA-03": "vela",
+    "US-CA-02": "pacifica",
+    "US-WA-01": "pacifica",
+    "US-TX-01": "deepwell",
+    "US-NE-01": "verdance",
+    "US-IA-01": "verdance",
+    "US-KS-01": "verdance"
+  },
+  "landmarks": [
+    { "id": "ghost-ashburn", "type": "ghost", "name": "阿什本幽灵机房", "lon": -77.49, "lat": 39.04, "desc": "零日瘟疫前全球流量最密集的机房群。断网十八年，冷却塔仍在运转，没人知道它在算什么。" },
+    { "id": "ghost-dalles", "type": "ghost", "name": "达尔斯幽灵机房", "lon": -121.18, "lat": 45.6, "desc": "哥伦比亚河畔的废弃数据中心，水电站仍在给它供电。卡斯卡迪亚至今不敢拉闸。" },
+    { "id": "ghost-bluffs", "type": "ghost", "name": "康瑟尔布拉夫斯幽灵机房", "lon": -95.86, "lat": 41.26, "desc": "绿脉农业用围栏封锁的旧机房。夜里偶尔有灯光按某种节律闪烁。" },
+    { "id": "ghost-quincy", "type": "ghost", "name": "昆西幽灵机房", "lon": -119.85, "lat": 47.23, "desc": "麦田中央的十二座无窗建筑，主权格网的探测请求全部石沉大海。" },
+    { "id": "ghost-mesa", "type": "ghost", "name": "梅萨幽灵机房", "lon": -111.83, "lat": 33.42, "desc": "沙漠里的机房仍在偷偷抽取地下水冷却。水权联盟想炸掉它，蛛网通讯出高价要买下它。" },
+    { "id": "dam-hoover", "type": "dam", "name": "胡佛大坝", "lon": -114.74, "lat": 36.02, "desc": "米德湖早已干涸见底，水权联盟的无人机日夜盘旋。谁控制这里，谁就控制西南的最后一滴水。" },
+    { "id": "dam-glen", "type": "dam", "name": "格伦峡谷大坝", "lon": -111.48, "lat": 36.94, "desc": "2066 年水战中被炸开一道裂口，至今仍在缓慢渗漏。" },
+    { "id": "ruin-miami", "type": "drowned", "name": "沉没的迈阿密", "lon": -80.19, "lat": 25.77, "desc": "2056 年被放弃。退潮时还能看到高楼的顶层，珊瑚港的走私船在楼宇之间穿行。" },
+    { "id": "ruin-delta", "type": "drowned", "name": "密西西比淹没带", "lon": -89.6, "lat": 29.3, "desc": "三角洲沉入海湾，石化厂的残骸在水下漏油，海面终年泛着彩虹色。" },
+    { "id": "grayout-ohio", "type": "grayout", "name": "灰冬断电带", "lon": -81.5, "lat": 38.9, "desc": "2039 年太阳风暴烧毁的变电站群。电网至今没有完全恢复，山谷里大片城镇仍然漆黑。" },
+    { "id": "hq-anvil", "type": "hq", "corp": "anvil", "name": "铁砧军工总部", "lon": -80.0, "lat": 40.44, "desc": "旧钢厂改建的军工城，执政府的大半军备在这里下线。" },
+    { "id": "hq-weavelink", "type": "hq", "corp": "weavelink", "name": "蛛网通讯总部", "lon": -121.89, "lat": 37.34, "desc": "西部主权格网的心脏，加州宪章区的实际权力中心。" },
+    { "id": "hq-vela", "type": "hq", "corp": "vela", "name": "薇拉神经总部", "lon": -117.16, "lat": 32.72, "desc": "义体与神经接口的研发园区，地下诊所的灰色订单比正规订单还多。" },
+    { "id": "hq-pacifica", "type": "hq", "corp": "pacifica", "name": "太平洋信托洛杉矶港", "lon": -118.27, "lat": 33.74, "desc": "新加坡总部在北美最大的港口租界，集装箱里装着整个西海岸的命脉。" },
+    { "id": "hq-deepwell", "type": "hq", "corp": "deepwell", "name": "深井能源总部", "lon": -95.37, "lat": 29.76, "desc": "海湾油田与第一座商用聚变堆都归它所有，孤星共和国的电费由它说了算。" },
+    { "id": "hq-verdance", "type": "hq", "corp": "verdance", "name": "绿脉农业总部", "lon": -95.94, "lat": 41.26, "desc": "大平原的粮食和净水都要经过这里的调度中心。" }
+  ]
+}

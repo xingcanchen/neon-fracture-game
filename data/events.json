@@ -1,0 +1,234 @@
+[
+  {
+    "id": "dust_storm", "title": "沙尘暴", "chance": 0.04,
+    "factions": ["compact", "lonestar", "plains", "mexico", "charter"],
+    "text": "一场持续一周的沙尘暴盖住了光伏阵列，公路和机场全部关闭。",
+    "options": [
+      { "text": "组织清理队，加班加点", "effects": "money:-200;stability_now:2", "ai": 1 },
+      { "text": "等风停", "effects": "power:-0.15@60", "ai": 1 }
+    ]
+  },
+  {
+    "id": "heatwave", "title": "热浪大停电", "chance": 0.03,
+    "text": "连续十天 45 度高温，空调负荷压垮了电网，三个城市陷入黑暗。",
+    "options": [
+      { "text": "紧急从邻国买电", "effects": "money:-300", "ai": 1 },
+      { "text": "工厂轮流限电", "effects": "prod:-0.1@60;stability_now:-3", "ai": 1 }
+    ]
+  },
+  {
+    "id": "desal_strike", "title": "淡化厂罢工", "chance": 0.03,
+    "text": "海水淡化厂的工人要求加薪三成，否则就关掉阀门。",
+    "options": [
+      { "text": "答应加薪", "effects": "money:-250", "ai": 2 },
+      { "text": "派军警接管工厂", "effects": "stability_now:-6", "ai": 1 },
+      { "text": "让企业接管运营", "effects": "water:0.05@365;credits:-0.03@365", "ai": 1 }
+    ]
+  },
+  {
+    "id": "neural_riot", "title": "神经过载暴动", "chance": 0.02,
+    "text": "一批劣质神经接口同时过载，上百名义体用户在街头失控。",
+    "options": [
+      { "text": "关闭所有义体诊所彻查", "effects": "augment_cost:0.15@180;stability_now:2", "ai": 1 },
+      { "text": "封锁街区，封锁消息", "effects": "stability_now:-8", "ai": 1 }
+    ]
+  },
+  {
+    "id": "corp_lobby", "title": "企业游说", "chance": 0.03,
+    "text": "一家巨型企业的说客带着一张支票来到议会，想要一份免税条款。",
+    "options": [
+      { "text": "收下支票", "effects": "money:500;stability_now:-4", "ai": 2 },
+      { "text": "把说客赶出去", "effects": "stability_now:3", "ai": 1 }
+    ]
+  },
+  {
+    "id": "ghost_server", "title": "幽灵机房", "chance": 0.02, "once": true,
+    "text": "一座灰冬前的废弃机房突然恢复供电，开始向外发送没人能解读的信号。",
+    "options": [
+      { "text": "派工程师进去调查", "effects": "money:-300;compute:0.15@365", "ai": 1 },
+      { "text": "卖给蛛网通讯", "effects": "money:600", "ai": 1 },
+      { "text": "炸掉它", "effects": "stability_now:2", "ai": 1 }
+    ]
+  },
+  {
+    "id": "refugees", "title": "难民潮", "chance": 0.03,
+    "text": "上万名难民涌到边境检查站，他们说身后的城镇已经没有水了。",
+    "options": [
+      { "text": "开放边境，安排进工厂", "effects": "stability_now:-4;prod:0.05@365", "ai": 1 },
+      { "text": "关闭边境", "effects": "stability_now:2", "ai": 1 }
+    ]
+  },
+  {
+    "id": "convoy_raid", "title": "车队袭击", "chance": 0.03,
+    "factions": ["compact", "lonestar", "mexico", "charter"],
+    "text": "沙漠里的游荡车队劫走了一整列运水车。",
+    "options": [
+      { "text": "雇用他们当辅助部队", "effects": "money:-150;army:militia:3", "ai": 1 },
+      { "text": "出兵清剿", "effects": "money:-150;stability_now:2", "ai": 1 },
+      { "text": "忍了，改走别的路线", "effects": "credits:-0.08@90", "ai": 1 }
+    ]
+  },
+  {
+    "id": "war_weariness", "title": "厌战情绪", "chance": 0.08,
+    "when": { "war": true, "stability_below": 50 },
+    "text": "前线的伤亡名单越来越长，城里开始出现反战标语。",
+    "options": [
+      { "text": "加大宣传力度", "effects": "money:-200;stability_now:4", "ai": 1 },
+      { "text": "开征战争特别税", "effects": "money:400;stability_now:-6", "ai": 1 }
+    ]
+  },
+  {
+    "id": "war_bonds", "title": "战争债券", "chance": 0.04,
+    "when": { "war": true },
+    "text": "财政部建议发行一批高息战争债券。",
+    "options": [
+      { "text": "发行", "effects": "money:800;credits:-0.05@365", "ai": 1 },
+      { "text": "不借这笔钱", "effects": "", "ai": 1 }
+    ]
+  },
+  {
+    "id": "boom", "title": "繁荣年代", "chance": 0.03,
+    "when": { "war": false, "stability_above": 60 },
+    "text": "和平带来了投资，城里的工地一个接一个开工。",
+    "options": [
+      { "text": "国家追加基建投资", "effects": "build_speed:0.2@180", "ai": 1 },
+      { "text": "减税，让市场自己来", "effects": "stability_now:5", "ai": 1 }
+    ]
+  },
+  {
+    "id": "ransomware", "title": "勒索软件", "chance": 0.03,
+    "text": "一个黑客组织锁住了国家科研机房，要求 400 信用点赎金。",
+    "options": [
+      { "text": "付钱", "effects": "money:-400", "ai": 1 },
+      { "text": "拒绝，自己恢复", "effects": "compute:-0.3@60", "ai": 1 }
+    ]
+  },
+  {
+    "id": "water_riot", "title": "缺水骚乱", "chance": 0.1,
+    "when": { "water_short": true },
+    "text": "配水站前排起了几公里的长队，有人砸开了水罐车。",
+    "options": [
+      { "text": "严格定量配给", "effects": "water_demand:-0.1@180;stability_now:-3", "ai": 1 },
+      { "text": "高价从外面买水", "effects": "money:-500", "ai": 1 }
+    ]
+  },
+  {
+    "id": "uprising", "title": "地方叛乱", "chance": 0.1,
+    "when": { "stability_below": 30 },
+    "text": "几个县的民兵宣布不再服从中央政府。",
+    "options": [
+      { "text": "派兵镇压", "effects": "money:-300;stability_now:3", "ai": 1 },
+      { "text": "让步，给他们自治权", "effects": "stability_now:6;credits:-0.1@180", "ai": 1 }
+    ]
+  },
+
+  {
+    "id": "reforging", "title": "重铸行动宣言", "chance": 1, "once": true,
+    "factions": ["directorate"], "when": { "to_year": 2071 },
+    "text": "执政官马库斯·黑尔在匹兹堡发表电视讲话：北美必须重新统一，第一步是五大湖。",
+    "options": [
+      { "text": "全国总动员", "effects": "prod:0.05;stability_now:-5", "ai": 1 },
+      { "text": "向企业借钱打仗", "effects": "money:600", "ai": 1 }
+    ]
+  },
+  {
+    "id": "free_accord", "title": "自由协约成立", "chance": 1, "once": true,
+    "factions": ["cascadia"], "when": { "to_year": 2071 },
+    "text": "卡斯卡迪亚、加州和科罗拉多在西雅图签下互助条约，各方都在看西雅图会不会真的出兵。",
+    "options": [
+      { "text": "承诺共同防御", "effects": "stability:3;relation:charter:10;relation:compact:10", "ai": 1 },
+      { "text": "先顾好自己", "effects": "money:400;relation:charter:-5", "ai": 1 }
+    ]
+  },
+  {
+    "id": "hoover", "title": "胡佛大坝危机", "chance": 0.1, "once": true,
+    "factions": ["compact", "charter"], "when": { "from_year": 2072 },
+    "text": "米德湖水位跌破死水位，下游的加州和上游的科罗拉多都声称水是自己的。",
+    "options": [
+      { "text": "强硬：派兵守住水闸", "effects": "water:0.1@365;relation:charter:-20;relation:compact:-20", "ai": 1 },
+      { "text": "谈判：按比例分水", "effects": "stability_now:3;relation:charter:10;relation:compact:10", "ai": 2 }
+    ]
+  },
+  {
+    "id": "detroit_defense", "title": "底特律工厂保卫战", "chance": 0.15, "once": true,
+    "factions": ["syndicate"], "when": { "war": true },
+    "text": "执政府的炮声已经能在底特律听见。工人们问：工厂是撤还是守？",
+    "options": [
+      { "text": "守！工人上前线", "effects": "army:militia:4;defense:0.1@365", "ai": 2 },
+      { "text": "把产线搬到北边", "effects": "build:mil:2;stability_now:-5", "ai": 1 }
+    ]
+  },
+  {
+    "id": "mexico_mediation", "title": "边境调停", "chance": 0.05, "once": true,
+    "factions": ["mexico"], "when": { "war": false },
+    "text": "北方几个交战国都派人来墨西哥城，请维加总统出面调停。",
+    "options": [
+      { "text": "当调停人", "effects": "stability_now:5;infamy:-3", "ai": 1 },
+      { "text": "两边都卖军火", "effects": "money:900", "ai": 1 }
+    ]
+  },
+  {
+    "id": "coral_route", "title": "走私航线之争", "chance": 0.06, "once": true,
+    "factions": ["coral"],
+    "text": "两个走私帮派为一条航线火并，码头上躺了二十具尸体。",
+    "options": [
+      { "text": "收编胜者", "effects": "army:militia:3;stability_now:-3", "ai": 1 },
+      { "text": "把航线收归港务局", "effects": "credits:0.1@365;stability_now:-5", "ai": 1 }
+    ]
+  },
+  {
+    "id": "cal_rationing", "title": "加州水配给令", "chance": 0.15, "once": true,
+    "factions": ["charter"], "when": { "water_short": true },
+    "text": "理事会讨论是否给每户装上限水阀，蛛网通讯的股东们很不高兴。",
+    "options": [
+      { "text": "强制限水", "effects": "water_demand:-0.15;stability_now:-6", "ai": 1 },
+      { "text": "让企业去外面买水", "effects": "money:-600;water:0.1@365", "ai": 1 }
+    ]
+  },
+  {
+    "id": "lonestar_hedge", "title": "两头下注", "chance": 0.05, "once": true,
+    "factions": ["lonestar"],
+    "text": "执政府和自由协约都在出高价买孤星的电。",
+    "options": [
+      { "text": "卖给执政府", "effects": "money:700;relation:directorate:15;relation:cascadia:-10", "ai": 1 },
+      { "text": "卖给自由协约", "effects": "money:700;relation:cascadia:15;relation:directorate:-10", "ai": 1 },
+      { "text": "两边都卖，价高者得", "effects": "money:1000;stability_now:-3", "ai": 1 }
+    ]
+  },
+  {
+    "id": "gulf_flood", "title": "大洪水", "chance": 0.05, "once": true,
+    "factions": ["gulf"],
+    "text": "飓风把密西西比河口的海水推进了城里，新奥尔良又淹了一半。",
+    "options": [
+      { "text": "倾尽国库救灾", "effects": "money:-400;stability_now:5", "ai": 1 },
+      { "text": "向外国求援", "effects": "money:300;stability_now:-3", "ai": 1 }
+    ]
+  },
+  {
+    "id": "canada_water", "title": "卖水合同", "chance": 0.05, "once": true,
+    "factions": ["canada"],
+    "text": "加州宪章区想签一份二十年的输水合同，开价惊人。",
+    "options": [
+      { "text": "签", "effects": "money:1200;relation:charter:15;water:-0.1", "ai": 2 },
+      { "text": "水是国家的，不卖", "effects": "stability:3", "ai": 1 }
+    ]
+  },
+  {
+    "id": "quebec_referendum", "title": "魁北克公投", "chance": 0.05, "once": true,
+    "factions": ["quebec"],
+    "text": "反对派要求就是否接受执政府保护举行公投。",
+    "options": [
+      { "text": "举行公投", "effects": "stability_now:6;relation:directorate:-10", "ai": 1 },
+      { "text": "以战时状态为由推迟", "effects": "stability_now:-5;relation:directorate:10", "ai": 1 }
+    ]
+  },
+  {
+    "id": "verdance_harvest", "title": "绿脉收割季", "chance": 0.08, "once": true,
+    "factions": ["plains"],
+    "text": "绿脉农业的基因小麦迎来丰收，公司要求按特许状拿走七成。",
+    "options": [
+      { "text": "照特许状办", "effects": "money:400", "ai": 2 },
+      { "text": "多留三成给农场主", "effects": "stability:4", "ai": 1 }
+    ]
+  }
+]

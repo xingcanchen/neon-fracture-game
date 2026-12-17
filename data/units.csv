@@ -1,0 +1,10 @@
+id,name,width,credits,industry,strength,soft,hard,defense,hardness,speed,requires_tech,trait,desc
+militia,民兵,1,20,75,100,8,1,10,0,4,,garrison,便宜；在本国控制的省份防守时攻击 +25%
+infantry,机械化步兵,2,60,160,100,15,4,20,0.2,6,,,主力步兵
+commando,义体突击队,2,120,265,90,28,8,25,0.1,6,cyber_commandos,urban,城市战 +20%
+armor,装甲营,3,150,330,80,20,25,25,0.7,5,,plains,平原和沙漠作战 +15%
+artillery,导弹炮兵,2,90,220,60,30,10,6,0.2,4,,artillery,只在后排输出，不承受正面伤害
+drones,无人机群,1,80,200,50,18,12,5,0,8,drone_swarm_control,drone,无视地形惩罚；敌方电子对抗阵地使其攻击 −50%
+cyber,网络战小组,1,100,260,30,0,0,5,0,6,intrusion_1,cyber,己方伤害 +15%，敌方无人机攻击 −30%
+gunship,倾转旋翼炮艇,2,180,350,60,25,20,10,0.5,10,tiltrotor,gunship,无视渡河惩罚
+mech,外骨骼机甲,3,300,550,120,30,30,35,0.8,4,exo_mech,,后期王牌单位
